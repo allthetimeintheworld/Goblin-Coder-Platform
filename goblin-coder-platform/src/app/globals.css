@@ -1,0 +1,390 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    /* Light Mode - Elegant Black & Gold Theme */
+    --background: 0 0% 98%;
+    --foreground: 0 0% 9%;
+    
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 9%;
+    
+    --primary: 45 93% 47%; /* Rich Gold */
+    --primary-foreground: 0 0% 9%;
+    
+    --secondary: 0 0% 15%; /* Near Black */
+    --secondary-foreground: 0 0% 98%;
+    
+    --accent: 38 92% 50%; /* Amber Gold */
+    --accent-foreground: 0 0% 9%;
+    
+    --muted: 0 0% 94%;
+    --muted-foreground: 0 0% 45%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    
+    --border: 0 0% 89%;
+    --input: 0 0% 89%;
+    --ring: 45 93% 47%;
+    
+    --gold: 45 93% 47%;
+    --gold-light: 48 96% 53%;
+    --gold-dark: 43 96% 40%;
+    
+    --radius: 0.75rem;
+  }
+ 
+  .dark {
+    /* Dark Mode - Luxurious Black & Gold Theme */
+    --background: 0 0% 4%;
+    --foreground: 0 0% 95%;
+    
+    --card: 0 0% 7%;
+    --card-foreground: 0 0% 95%;
+    
+    --primary: 45 93% 47%; /* Rich Gold */
+    --primary-foreground: 0 0% 4%;
+    
+    --secondary: 43 96% 56%; /* Bright Gold */
+    --secondary-foreground: 0 0% 4%;
+    
+    --accent: 38 92% 50%; /* Amber Gold */
+    --accent-foreground: 0 0% 4%;
+    
+    --muted: 0 0% 12%;
+    --muted-foreground: 0 0% 60%;
+    
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 0 0% 98%;
+    
+    --border: 0 0% 18%;
+    --input: 0 0% 18%;
+    --ring: 45 93% 47%;
+    
+    --gold: 45 93% 47%;
+    --gold-light: 48 96% 53%;
+    --gold-dark: 43 96% 40%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 16px;
+    letter-spacing: -0.01em;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  
+  code, pre {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+@layer components {
+  /* Polished button styles */
+  .btn-primary {
+    @apply bg-primary hover:bg-primary/90 text-primary-foreground font-semibold py-3.5 px-10 rounded-xl transition-all duration-300 shadow-lg shadow-primary/20 hover:shadow-2xl hover:shadow-primary/30 hover:-translate-y-0.5 active:translate-y-0;
+  }
+  
+  .btn-secondary {
+    @apply bg-secondary hover:bg-secondary/90 text-secondary-foreground font-semibold py-3.5 px-10 rounded-xl transition-all duration-300 shadow-lg shadow-secondary/20 hover:shadow-2xl hover:shadow-secondary/30 hover:-translate-y-0.5 active:translate-y-0;
+  }
+  
+  .btn-outline {
+    @apply border-2 border-primary/50 text-primary hover:bg-primary hover:text-primary-foreground hover:border-primary font-semibold py-3.5 px-10 rounded-xl transition-all duration-300 hover:shadow-lg hover:shadow-primary/20 hover:-translate-y-0.5 active:translate-y-0;
+  }
+  
+  /* Card styles */
+  .game-card {
+    @apply bg-card border border-border rounded-2xl p-6 shadow-md hover:shadow-2xl transition-all duration-300 hover:scale-[1.02] hover:border-primary/50;
+  }
+  
+  .game-card-glow {
+    @apply relative overflow-hidden;
+  }
+  
+  .game-card-glow::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(234, 179, 8, 0.1) 0%, transparent 70%);
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+  
+  .game-card-glow:hover::before {
+    opacity: 1;
+  }
+  
+  /* Difficulty badges - Gaming style */
+  .badge-easy {
+    @apply inline-flex items-center px-4 py-1.5 rounded-full text-sm font-bold bg-green-500 text-white shadow-md;
+  }
+  
+  .badge-medium {
+    @apply inline-flex items-center px-4 py-1.5 rounded-full text-sm font-bold bg-yellow-500 text-white shadow-md;
+  }
+  
+  .badge-hard {
+    @apply inline-flex items-center px-4 py-1.5 rounded-full text-sm font-bold bg-red-500 text-white shadow-md;
+  }
+  
+  /* Badge base class */
+  .badge {
+    @apply inline-flex items-center px-4 py-1.5 rounded-full text-sm font-bold shadow-md;
+  }
+  
+  /* Header/Navigation */
+  .nav-link {
+    @apply text-foreground/80 hover:text-primary font-semibold transition-colors duration-200 relative;
+  }
+  
+  .nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: hsl(var(--primary));
+    transition: width 0.3s;
+  }
+  
+  .nav-link:hover::after {
+    width: 100%;
+  }
+  
+  /* Input styles */
+  .input-gaming {
+    @apply w-full px-4 py-3 bg-background border-2 border-border rounded-xl focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all;
+  }
+  
+  /* Table styles */
+  .table-gaming {
+    @apply w-full border-separate border-spacing-0;
+  }
+  
+  .table-gaming thead {
+    @apply bg-muted/50;
+  }
+  
+  .table-gaming thead th {
+    @apply px-6 py-4 text-left text-sm font-bold uppercase tracking-wider first:rounded-tl-xl last:rounded-tr-xl;
+  }
+  
+  .table-gaming tbody tr {
+    @apply bg-card hover:bg-muted/30 transition-colors cursor-pointer;
+  }
+  
+  .table-gaming tbody td {
+    @apply px-6 py-4 border-t border-border;
+  }
+  
+  /* Gradient text - Black to Gold */
+  .gradient-text {
+    @apply bg-gradient-to-r from-primary via-accent to-secondary bg-clip-text text-transparent;
+  }
+  
+  .gradient-text-gold {
+    background: linear-gradient(135deg, hsl(45 93% 47%), hsl(38 92% 50%), hsl(48 96% 53%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  /* Glow effects - Gold theme */
+  .glow-primary {
+    box-shadow: 0 0 20px rgba(234, 179, 8, 0.4);
+  }
+  
+  .glow-secondary {
+    box-shadow: 0 0 20px rgba(234, 179, 8, 0.3);
+  }
+  
+  .glow-success {
+    box-shadow: 0 0 20px rgba(34, 197, 94, 0.5);
+  }
+  
+  .glow-gold {
+    box-shadow: 0 0 30px rgba(234, 179, 8, 0.5), 0 0 60px rgba(234, 179, 8, 0.2);
+  }
+  
+  /* Animations */
+  @keyframes pulse-slow {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.8; }
+  }
+  
+  .animate-pulse-slow {
+    animation: pulse-slow 3s ease-in-out infinite;
+  }
+  
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+  }
+  
+  .animate-float {
+    animation: float 3s ease-in-out infinite;
+  }
+  
+  /* Status indicator */
+  .status-dot {
+    @apply inline-block w-2 h-2 rounded-full;
+  }
+  
+  .status-solved {
+    @apply bg-green-500;
+  }
+  
+  .status-attempted {
+    @apply bg-yellow-500;
+  }
+  
+  .status-not-started {
+    @apply bg-gray-300;
+  }
+  
+  /* Code editor styles */
+  .code-editor {
+    @apply bg-[#1e1e1e] text-gray-100 font-mono text-sm p-4 rounded-xl border border-border min-h-[400px];
+  }
+  
+  /* Scrollbar styles */
+  ::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: hsl(var(--muted));
+    border-radius: 6px;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--primary));
+    border-radius: 6px;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--secondary));
+  }
+  
+  /* Container utility */
+  .container-custom {
+    max-width: 1280px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  
+  @media (min-width: 1536px) {
+    .container-custom {
+      max-width: 1400px;
+    }
+  }
+  
+  /* Hero section - Black & Gold gradient */
+  .hero-section {
+    position: relative;
+    background: linear-gradient(
+      135deg,
+      hsl(var(--background)),
+      hsl(var(--primary) / 0.08),
+      hsl(var(--accent) / 0.05)
+    );
+  }
+  
+  .dark .hero-section {
+    background: linear-gradient(
+      135deg,
+      hsl(0 0% 4%),
+      hsl(45 93% 47% / 0.08),
+      hsl(0 0% 8%)
+    );
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  /* Animation utilities for dropdowns and modals */
+  .animate-in {
+    animation: animateIn 0.2s ease-out;
+  }
+  
+  .fade-in {
+    animation: fadeIn 0.2s ease-out;
+  }
+  
+  .slide-in-from-top-2 {
+    animation: slideInFromTop 0.2s ease-out;
+  }
+  
+  @keyframes animateIn {
+    from {
+      opacity: 0;
+      transform: scale(0.95);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  
+  @keyframes slideInFromTop {
+    from {
+      opacity: 0;
+      transform: translateY(-8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Line clamp utilities */
+  .line-clamp-1 {
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  
+  .line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}
