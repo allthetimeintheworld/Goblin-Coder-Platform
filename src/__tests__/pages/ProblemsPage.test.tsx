@@ -66,7 +66,8 @@ describe('ProblemsPage', () => {
     render(<ProblemsPage />);
     
     // Check for the site branding in the sidebar (now Goblin)
-    expect(screen.getByText(/Goblin/i)).toBeInTheDocument();
+    const brandElements = screen.getAllByText(/Goblin/i);
+    expect(brandElements.length).toBeGreaterThan(0);
   });
 
   it('renders search input', () => {

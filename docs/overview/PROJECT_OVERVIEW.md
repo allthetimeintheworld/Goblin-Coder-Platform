@@ -10,12 +10,12 @@
 📦 WHAT'S BEEN CREATED:
 
 1. DOCUMENTATION (docs/)
-   • ARCHITECTURE.md - System design, security, scalability
-   • AI_REFERENCE.md - Development patterns and guidelines
-   • ROADMAP.md - 10-week development timeline
-   • DEVELOPMENT_PROMPT.md - Enhanced AI prompt for development
+   • docs/architecture/ARCHITECTURE.md - System design, security, scalability
+   • docs/reference/AI_REFERENCE.md - Development patterns and guidelines
+   • docs/status/ROADMAP.md - 10-week development timeline
+   • docs/guides/DEVELOPMENT_PROMPT.md - Enhanced AI prompt for development
    • QUICK_START.md - Setup and getting started guide
-   • PROJECT_SUMMARY.md - Comprehensive overview
+   • docs/overview/PROJECT_SUMMARY.md - Comprehensive overview
 
 2. DATABASE SCHEMA (prisma/schema.prisma)
    • User authentication models (NextAuth)
@@ -71,14 +71,14 @@
 2. Configure .env with database and API keys
 3. Run database migrations: npm run db:push
 4. Start development: npm run dev
-5. Follow ROADMAP.md for feature implementation
+5. Follow docs/status/ROADMAP.md for feature implementation
 
 📚 KEY DOCUMENTS TO READ:
 
 1. START HERE: docs/QUICK_START.md
-2. ARCHITECTURE: docs/ARCHITECTURE.md
-3. DEVELOPMENT: docs/AI_REFERENCE.md
-4. TIMELINE: docs/ROADMAP.md
+2. ARCHITECTURE: docs/architecture/ARCHITECTURE.md
+3. DEVELOPMENT: docs/reference/AI_REFERENCE.md
+4. TIMELINE: docs/status/ROADMAP.md
 
 🛠️ TECH STACK:
 
@@ -118,6 +118,6 @@ Deployment: Vercel
 ═══════════════════════════════════════════════════════════════════════════════
 
 Your project is ready to build! Start with authentication, then problem display,
-then the code editor. Follow the 10-week roadmap in docs/ROADMAP.md.
+then the code editor. Follow the 10-week roadmap in docs/status/ROADMAP.md.
 
 Good luck! 🚀

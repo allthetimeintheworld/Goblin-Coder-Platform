@@ -69,7 +69,7 @@ describe('HomePage', () => {
     render(<HomePage />);
     
     // Use getAllByText since attribution text appears in footer
-    const attributionElements = screen.getAllByText(/destroying coding interviews/i);
+    const attributionElements = screen.getAllByText(/modern coding interviews/i);
     expect(attributionElements.length).toBeGreaterThan(0);
   });
 

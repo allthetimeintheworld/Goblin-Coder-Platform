@@ -95,8 +95,8 @@
 │  📝 KEY FILES TO EXPLORE                                                     │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
-│  📄 QUICKSTART.md        → Fastest way to get started                       │
-│  📄 MVP_STATUS.md        → Detailed status report                           │
+│  📄 docs/guides/QUICKSTART.md        → Fastest way to get started                       │
+│  📄 docs/status/MVP_STATUS.md        → Detailed status report                           │
 │  📄 README.md            → Project overview                                 │
 │  📁 docs/                → All documentation                                │
 │  📁 src/app/             → All page components                              │

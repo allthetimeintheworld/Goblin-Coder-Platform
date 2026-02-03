@@ -22,9 +22,9 @@ Then visit: **http://localhost:3000**
 ```
 goblin-coder-platform/
 ├── 📂 docs/                    # All documentation
-│   ├── ARCHITECTURE.md         # System design
-│   ├── AI_REFERENCE.md         # Dev patterns
-│   ├── ROADMAP.md              # 10-week plan
+│   ├── docs/architecture/ARCHITECTURE.md         # System design
+│   ├── docs/reference/AI_REFERENCE.md         # Dev patterns
+│   ├── docs/status/ROADMAP.md              # 10-week plan
 │   └── ...
 ├── 📂 src/
 │   ├── 📂 app/                 # Next.js 14 App Router
@@ -45,7 +45,7 @@ goblin-coder-platform/
 │   └── schema.prisma           # Database schema
 ├── package.json                # Dependencies
 ├── start.sh                    # Quick start script
-└── MVP_STATUS.md               # This file
+└── docs/status/MVP_STATUS.md               # This file
 ```
 
 ---
@@ -208,11 +208,11 @@ npx tsc --noEmit
 
 All detailed docs are in the `docs/` folder:
 
-1. **ARCHITECTURE.md** - System design, tech stack, data flow
-2. **AI_REFERENCE.md** - Code patterns and conventions
-3. **ROADMAP.md** - 10-week development timeline
+1. **docs/architecture/ARCHITECTURE.md** - System design, tech stack, data flow
+2. **docs/reference/AI_REFERENCE.md** - Code patterns and conventions
+3. **docs/status/ROADMAP.md** - 10-week development timeline
 4. **QUICK_START.md** - Setup instructions
-5. **PROJECT_SUMMARY.md** - Complete overview
+5. **docs/overview/PROJECT_SUMMARY.md** - Complete overview
 
 ---
 
@@ -265,7 +265,7 @@ Edit `src/app/globals.css` to customize colors:
 ## 📞 SUPPORT
 
 - Check `docs/` folder for detailed documentation
-- Review `MVP_STATUS.md` for current status
+- Review `docs/status/MVP_STATUS.md` for current status
 - See `README.md` for project overview
 
 ---

@@ -17,10 +17,10 @@ A complete foundation for an **Interactive Coding Interview Platform**. This is 
 ## 📁 What's Included
 
 ### Documentation (`/docs`)
-1. **ARCHITECTURE.md** - System design, data flow, security considerations
-2. **AI_REFERENCE.md** - Development patterns, code style, best practices
-3. **ROADMAP.md** - 10-week development plan with milestones
-4. **DEVELOPMENT_PROMPT.md** - Enhanced prompt for AI-assisted development
+1. **docs/architecture/ARCHITECTURE.md** - System design, data flow, security considerations
+2. **docs/reference/AI_REFERENCE.md** - Development patterns, code style, best practices
+3. **docs/status/ROADMAP.md** - 10-week development plan with milestones
+4. **docs/guides/DEVELOPMENT_PROMPT.md** - Enhanced prompt for AI-assisted development
 5. **QUICK_START.md** - Setup instructions and next steps
 
 ### Database Schema (`/prisma`)
@@ -129,10 +129,10 @@ This platform teaches:
 
 ### For Development:
 1. Read `docs/QUICK_START.md` for setup
-2. Follow `docs/ROADMAP.md` for feature order
-3. Reference `docs/ARCHITECTURE.md` for design decisions
-4. Use `docs/AI_REFERENCE.md` as coding guide
-5. Share `docs/DEVELOPMENT_PROMPT.md` with AI assistants
+2. Follow `docs/status/ROADMAP.md` for feature order
+3. Reference `docs/architecture/ARCHITECTURE.md` for design decisions
+4. Use `docs/reference/AI_REFERENCE.md` as coding guide
+5. Share `docs/guides/DEVELOPMENT_PROMPT.md` with AI assistants
 
 ### For Project Management:
 - Roadmap provides 10-week timeline
@@ -174,12 +174,12 @@ goblin-coder-interview-platform/
 ├── .env.example
 ├── .gitignore
 ├── docs/
-│   ├── ARCHITECTURE.md (System design & data flow)
-│   ├── AI_REFERENCE.md (Development guidelines)
-│   ├── ROADMAP.md (10-week plan)
-│   ├── DEVELOPMENT_PROMPT.md (AI instructions)
+│   ├── docs/architecture/ARCHITECTURE.md (System design & data flow)
+│   ├── docs/reference/AI_REFERENCE.md (Development guidelines)
+│   ├── docs/status/ROADMAP.md (10-week plan)
+│   ├── docs/guides/DEVELOPMENT_PROMPT.md (AI instructions)
 │   ├── QUICK_START.md (Setup guide)
-│   └── PROJECT_SUMMARY.md (This file)
+│   └── docs/overview/PROJECT_SUMMARY.md (This file)
 ├── prisma/
 │   └── schema.prisma (Complete database schema)
 └── src/

@@ -35,14 +35,14 @@ An interactive web platform for coding interview preparation based on common Tec
 - **Judge0 API** for code execution
 
 ### Infrastructure
-- **cloudflre** for deployment
+- **Cloudflare** for deployment
 - **Supabase** for database hosting
 - **Docker** for local development
 
 ## Project Structure
 
 ```
-goblin-coder-interview-platform/
+Goblin-Coder-Platform/
 ├── src/
 │   ├── app/                    # Next.js App Router
 │   ├── components/             # Reusable UI components

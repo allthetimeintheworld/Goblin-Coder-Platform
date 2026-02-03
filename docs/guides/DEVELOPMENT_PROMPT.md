@@ -60,16 +60,16 @@ src/
 ### When Implementing Features:
 
 1. **Always Reference Documentation**
-   - Check `docs/ARCHITECTURE.md` for system design
-   - Follow `docs/AI_REFERENCE.md` for coding patterns
-   - Update `docs/ROADMAP.md` as tasks complete
+   - Check `docs/architecture/ARCHITECTURE.md` for system design
+   - Follow `docs/reference/AI_REFERENCE.md` for coding patterns
+   - Update `docs/status/ROADMAP.md` as tasks complete
 
 2. **Code Quality Standards**
    - Use TypeScript strict mode (no `any` types)
    - Implement proper error handling (try-catch blocks)
    - Add input validation with Zod schemas
    - Write semantic, accessible HTML
-   - Follow naming conventions from AI_REFERENCE.md
+   - Follow naming conventions from docs/reference/AI_REFERENCE.md
 
 3. **Component Development**
    - Create reusable, composable components
@@ -138,7 +138,7 @@ When working on this project:
 
 1. **Always check existing code** before creating new files
 2. **Reference the schema** (prisma/schema.prisma) for data structures
-3. **Use established patterns** from AI_REFERENCE.md
+3. **Use established patterns** from docs/reference/AI_REFERENCE.md
 4. **Maintain consistency** with existing component structure
 5. **Test thoroughly** after each feature
 6. **Update documentation** as you build
