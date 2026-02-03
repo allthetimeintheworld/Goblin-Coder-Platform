@@ -49,9 +49,9 @@ echo ""
 # ============================================
 echo -e "${YELLOW}Phase 2: Configuration Files${NC}"
 
-test_check "Dockerfile exists" "[ -f Dockerfile ]"
-test_check "docker-compose.yml exists" "[ -f docker-compose.yml ]"
-test_check "docker-compose.prod.yml exists" "[ -f docker-compose.prod.yml ]"
+test_check "Dockerfile exists" "[ -f docker/Dockerfile ]"
+test_check "docker-compose.yml exists" "[ -f docker/docker-compose.yml ]"
+test_check "docker-compose.prod.yml exists" "[ -f docker/docker-compose.prod.yml ]"
 test_check ".dockerignore exists" "[ -f .dockerignore ]"
 test_check ".env.example exists" "[ -f .env.example ]"
 test_check "Makefile exists" "[ -f Makefile ]"
@@ -64,12 +64,12 @@ echo ""
 # ============================================
 echo -e "${YELLOW}Phase 3: Dockerfile Validation${NC}"
 
-test_check "Dockerfile has deps stage" "grep -q 'AS deps' Dockerfile"
-test_check "Dockerfile has development stage" "grep -q 'AS development' Dockerfile"
-test_check "Dockerfile has builder stage" "grep -q 'AS builder' Dockerfile"
-test_check "Dockerfile has production stage" "grep -q 'AS production' Dockerfile"
-test_check "Dockerfile uses node:20-alpine" "grep -q 'node:20-alpine' Dockerfile"
-test_check "Dockerfile runs prisma generate" "grep -q 'prisma generate' Dockerfile"
+test_check "Dockerfile has deps stage" "grep -q 'AS deps' docker/Dockerfile"
+test_check "Dockerfile has development stage" "grep -q 'AS development' docker/Dockerfile"
+test_check "Dockerfile has builder stage" "grep -q 'AS builder' docker/Dockerfile"
+test_check "Dockerfile has production stage" "grep -q 'AS production' docker/Dockerfile"
+test_check "Dockerfile uses node:20-alpine" "grep -q 'node:20-alpine' docker/Dockerfile"
+test_check "Dockerfile runs prisma generate" "grep -q 'prisma generate' docker/Dockerfile"
 
 echo ""
 
@@ -78,12 +78,12 @@ echo ""
 # ============================================
 echo -e "${YELLOW}Phase 4: Docker Compose Validation${NC}"
 
-test_check "docker-compose.yml is valid YAML" "docker-compose config -q"
-test_check "Compose has db service" "grep -q 'db:' docker-compose.yml"
-test_check "Compose has app service" "grep -q 'app:' docker-compose.yml"
-test_check "Compose has postgres image" "grep -q 'postgres:' docker-compose.yml"
-test_check "Compose has healthcheck" "grep -q 'healthcheck:' docker-compose.yml"
-test_check "Compose has volume mounts for dev" "grep -q './src:/app/src' docker-compose.yml"
+test_check "docker-compose.yml is valid YAML" "docker-compose -f docker/docker-compose.yml config -q"
+test_check "Compose has db service" "grep -q 'db:' docker/docker-compose.yml"
+test_check "Compose has app service" "grep -q 'app:' docker/docker-compose.yml"
+test_check "Compose has postgres image" "grep -q 'postgres:' docker/docker-compose.yml"
+test_check "Compose has healthcheck" "grep -q 'healthcheck:' docker/docker-compose.yml"
+test_check "Compose has volume mounts for dev" "grep -q '../src:/app/src' docker/docker-compose.yml"
 
 echo ""
 
@@ -105,7 +105,7 @@ if [ "$1" == "--full" ]; then
     echo -e "${YELLOW}Phase 6: Docker Build Test${NC}"
     
     echo "Building Docker images (this may take a few minutes)..."
-    test_check "Development image builds" "docker-compose build app"
+    test_check "Development image builds" "docker-compose -f docker/docker-compose.yml build app"
     
     echo ""
 fi

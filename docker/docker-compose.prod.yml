@@ -1,10 +1,10 @@
 # Docker Compose Production Override
-# Usage: docker-compose -f docker-compose.yml -f docker-compose.prod.yml up -d
+# Usage: docker-compose -f docker/docker-compose.yml -f docker/docker-compose.prod.yml up -d
 
 services:
   app:
     build:
-      context: .
+      context: ..
       dockerfile: Dockerfile
       target: production
     container_name: goblin-app-prod

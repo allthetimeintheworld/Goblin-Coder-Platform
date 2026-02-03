@@ -42,7 +42,7 @@ help:
 
 # Build Docker images
 build:
-	docker-compose build
+	docker-compose -f docker/docker-compose.yml build
 
 # Start all services
 up:
@@ -51,7 +51,7 @@ up:
 		cp .env.example .env.local; \
 		echo "Please edit .env.local with your settings"; \
 	fi
-	docker-compose up -d
+	docker-compose -f docker/docker-compose.yml up -d
 	@echo ""
 	@echo "🚀 Services started!"
 	@echo "   App:      http://localhost:3000"
@@ -61,19 +61,19 @@ up:
 
 # Start with logs attached
 up-logs:
-	docker-compose up
+	docker-compose -f docker/docker-compose.yml up
 
 # Stop all services
 down:
-	docker-compose down
+	docker-compose -f docker/docker-compose.yml down
 
 # View logs
 logs:
-	docker-compose logs -f app
+	docker-compose -f docker/docker-compose.yml logs -f app
 
 # Open shell in app container
 shell:
-	docker-compose exec app sh
+	docker-compose -f docker/docker-compose.yml exec app sh
 
 # ============================================
 # DATABASE
@@ -81,25 +81,25 @@ shell:
 
 # Open PostgreSQL shell
 db-shell:
-	docker-compose exec db psql -U goblin_user -d goblin_db
+	docker-compose -f docker/docker-compose.yml exec db psql -U goblin_user -d goblin_db
 
 # Run migrations
 db-migrate:
-	docker-compose exec app npx prisma migrate dev
+	docker-compose -f docker/docker-compose.yml exec app npx prisma migrate dev
 
 # Seed database
 db-seed:
-	docker-compose exec app npx prisma db seed
+	docker-compose -f docker/docker-compose.yml exec app npx prisma db seed
 
 # Reset database (WARNING: deletes all data)
 db-reset:
 	@echo "WARNING: This will delete all data in the database!"
 	@read -p "Are you sure? [y/N] " confirm && [ "$$confirm" = "y" ]
-	docker-compose exec app npx prisma migrate reset --force
+	docker-compose -f docker/docker-compose.yml exec app npx prisma migrate reset --force
 
 # Open Prisma Studio (database GUI)
 db-studio:
-	docker-compose exec app npx prisma studio
+	docker-compose -f docker/docker-compose.yml exec app npx prisma studio
 
 # ============================================
 # TESTING
@@ -107,15 +107,15 @@ db-studio:
 
 # Run tests
 test:
-	docker-compose run --rm test npm test
+	docker-compose -f docker/docker-compose.yml run --rm test npm test
 
 # Run tests in watch mode
 test-watch:
-	docker-compose run --rm test npm run test:watch
+	docker-compose -f docker/docker-compose.yml run --rm test npm run test:watch
 
 # Run tests with coverage
 test-cov:
-	docker-compose run --rm test npm run test:coverage
+	docker-compose -f docker/docker-compose.yml run --rm test npm run test:coverage
 
 # Run tests locally (without Docker)
 test-local:
@@ -127,11 +127,11 @@ test-local:
 
 # Build production image
 prod-build:
-	docker build --target production -t goblin-platform:prod .
+	docker build -f docker/Dockerfile --target production -t goblin-platform:prod .
 
 # Run production build
 prod:
-	docker-compose -f docker-compose.yml -f docker-compose.prod.yml up -d
+	docker-compose -f docker/docker-compose.yml -f docker/docker-compose.prod.yml up -d
 
 # ============================================
 # TOOLS
@@ -139,7 +139,7 @@ prod:
 
 # Start pgAdmin
 pgadmin:
-	docker-compose --profile tools up -d pgadmin
+	docker-compose -f docker/docker-compose.yml --profile tools up -d pgadmin
 	@echo "pgAdmin available at http://localhost:5050"
 	@echo "Login: admin@goblin.local / admin"
 
@@ -151,16 +151,16 @@ pgadmin:
 clean:
 	@echo "WARNING: This will remove all containers and volumes!"
 	@read -p "Are you sure? [y/N] " confirm && [ "$$confirm" = "y" ]
-	docker-compose down -v --remove-orphans
+	docker-compose -f docker/docker-compose.yml down -v --remove-orphans
 	docker rmi goblin-platform:prod 2>/dev/null || true
 
 # Remove all containers and volumes for this project
 dockerclean:
-	docker-compose down -v --remove-orphans
+	docker-compose -f docker/docker-compose.yml down -v --remove-orphans
 
 # Remove everything including images
 clean-all: clean
-	docker-compose down --rmi all -v --remove-orphans
+	docker-compose -f docker/docker-compose.yml down --rmi all -v --remove-orphans
 
 # ============================================
 # QUICK START
@@ -173,12 +173,12 @@ init:
 		cp .env.example .env.local; \
 		echo "Created .env.local - please edit with your settings"; \
 	fi
-	docker-compose build
-	docker-compose up -d
+	docker-compose -f docker/docker-compose.yml build
+	docker-compose -f docker/docker-compose.yml up -d
 	@echo "Waiting for database..."
 	@sleep 5
-	docker-compose exec app npx prisma migrate deploy
-	docker-compose exec app npx prisma db seed || true
+	docker-compose -f docker/docker-compose.yml exec app npx prisma migrate deploy
+	docker-compose -f docker/docker-compose.yml exec app npx prisma db seed || true
 	@echo ""
 	@echo "✅ Setup complete!"
 	@echo "   App running at: http://localhost:3000"

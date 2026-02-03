@@ -51,6 +51,7 @@ Goblin-Coder-Platform/
 │   └── data/                  # Static data (problems, tips)
 ├── prisma/                    # Database schema and migrations
 ├── public/                    # Static assets
+├── docker/                    # Dockerfiles, compose, and DB init scripts
 ├── docs/                      # Architecture and design docs
 └── config files
 ```
