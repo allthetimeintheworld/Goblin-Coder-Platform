@@ -1,5 +1,8 @@
 # Development Roadmap
 
+Docs Index: `docs/INDEX.md`
+
+
 ## Phase 1: Foundation Setup (Week 1-2)
 
 ### Week 1: Project Initialization

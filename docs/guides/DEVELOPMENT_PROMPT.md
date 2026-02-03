@@ -1,5 +1,8 @@
 # Enhanced Prompt for AI Development
 
+Docs Index: `docs/INDEX.md`
+
+
 ## Project Context
 
 You are building an **Goblin Coding Interview Platform**. This is an educational platform designed to help developers prepare for technical interviews.

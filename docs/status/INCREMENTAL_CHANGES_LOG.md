@@ -1,11 +1,14 @@
-# 🧪 INCREMENTAL VISUAL CHANGES - TEST LOG
+# INCREMENTAL VISUAL CHANGES - TEST LOG
+
+Docs Index: `docs/INDEX.md`
+
 
 **Date:** January 28, 2026  
 **Strategy:** Make one change at a time, test, then proceed
 
 ---
 
-## ✅ Change #1: Enhanced Hero Gradient (COMPLETED)
+## Change #1: Enhanced Hero Gradient (COMPLETED)
 
 ### What Changed:
 **File:** `src/app/globals.css` (line 277)
@@ -47,7 +50,7 @@
 
 ---
 
-## 📋 Next Changes (Pending Approval)
+## Next Changes (Pending Approval)
 
 ### Change #2: Add Subtle Background Pattern (READY)
 - Add dot grid pattern to body
@@ -76,7 +79,7 @@
 
 ---
 
-## 🎯 Testing Checklist
+## Testing Checklist
 
 For each change, verify:
 - [ ] Light mode looks good
@@ -88,7 +91,7 @@ For each change, verify:
 
 ---
 
-## 📝 Notes
+## Notes
 
 - Server running on port 3000
 - Dark mode toggle working

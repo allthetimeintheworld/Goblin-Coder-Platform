@@ -1,15 +1,18 @@
-# 🎯 QUICK START GUIDE - Goblin Coder Platform MVP
+# QUICK START GUIDE - Goblin Coder Platform MVP
 
-## ⚡ FASTEST START (Single Command)
+Docs Index: `docs/INDEX.md`
+
+
+## FASTEST START (Single Command)
 
 ```bash
-cd /home/j/Desktop/goblin-coder-platform && ./scripts/start.sh
+cd /home/phantom/Documents/code/experiments/Goblin-Coder-Platform && ./scripts/start.sh
 ```
 
 **OR manually:**
 
 ```bash
-cd /home/j/Desktop/goblin-coder-platform
+cd /home/phantom/Documents/code/experiments/Goblin-Coder-Platform
 npm run dev
 ```
 
@@ -17,14 +20,16 @@ Then visit: **http://localhost:3000**
 
 ---
 
-## 📁 PROJECT STRUCTURE
+## PROJECT STRUCTURE
 
 ```
 goblin-coder-platform/
 ├── 📂 docs/                    # All documentation
-│   ├── docs/architecture/ARCHITECTURE.md         # System design
-│   ├── docs/reference/AI_REFERENCE.md         # Dev patterns
-│   ├── docs/status/ROADMAP.md              # 10-week plan
+│   ├── architecture/ARCHITECTURE.md         # System design
+│   ├── reference/AI_REFERENCE.md            # Dev patterns
+│   ├── status/ROADMAP.md                    # 10-week plan
+│   ├── status/MVP_STATUS.md                 # MVP status
+│   ├── guides/QUICKSTART.md                 # This file
 │   └── ...
 ├── 📂 src/
 │   ├── 📂 app/                 # Next.js 14 App Router
@@ -45,12 +50,12 @@ goblin-coder-platform/
 │   └── schema.prisma           # Database schema
 ├── package.json                # Dependencies
 ├── scripts/start.sh            # Quick start script
-└── docs/status/MVP_STATUS.md               # This file
+└── docs/guides/QUICKSTART.md               # This file
 ```
 
 ---
 
-## 🌐 AVAILABLE ROUTES
+## AVAILABLE ROUTES
 
 Once the dev server is running:
 
@@ -66,9 +71,9 @@ Once the dev server is running:
 
 ---
 
-## ✨ FEATURES INCLUDED (Phase 1)
+## FEATURES INCLUDED (Phase 1)
 
-### ✅ Fully Functional:
+### Fully Functional:
 - **3 Complete Problems** from "Modern Coding Interviews"
 - **Progressive Hints System** (click to reveal one at a time)
 - **Problem Examples** with input/output
@@ -80,7 +85,7 @@ Once the dev server is running:
 - **Category Tags** (Arrays & Strings, etc.)
 - **Clean Navigation**
 
-### 🚧 Coming in Phase 2:
+### Coming in Phase 2:
 - Real authentication (NextAuth)
 - Code execution (Judge0 API)
 - Monaco Editor (replacing textarea)
@@ -91,7 +96,7 @@ Once the dev server is running:
 
 ---
 
-## 🧪 TESTING CHECKLIST
+## TESTING CHECKLIST
 
 ### 1. Home Page (`/`)
 - [ ] Hero section loads
@@ -134,7 +139,7 @@ Once the dev server is running:
 
 ---
 
-## 📦 DEPENDENCIES INSTALLED
+## DEPENDENCIES INSTALLED
 
 - **Next.js 14** - React framework
 - **TypeScript** - Type safety
@@ -145,7 +150,7 @@ Once the dev server is running:
 
 ---
 
-## 🔧 USEFUL COMMANDS
+## USEFUL COMMANDS
 
 ```bash
 # Start dev server
@@ -172,7 +177,7 @@ npm run build 2>&1 | tail -30
 
 ---
 
-## 🐛 TROUBLESHOOTING
+## TROUBLESHOOTING
 
 ### Port 3000 already in use?
 ```bash
@@ -204,19 +209,19 @@ npx tsc --noEmit
 
 ---
 
-## 📚 DOCUMENTATION
+## DOCUMENTATION
 
 All detailed docs are in the `docs/` folder:
 
 1. **docs/architecture/ARCHITECTURE.md** - System design, tech stack, data flow
 2. **docs/reference/AI_REFERENCE.md** - Code patterns and conventions
 3. **docs/status/ROADMAP.md** - 10-week development timeline
-4. **QUICK_START.md** - Setup instructions
+4. **docs/guides/QUICKSTART.md** - Setup instructions
 5. **docs/overview/PROJECT_SUMMARY.md** - Complete overview
 
 ---
 
-## 🎨 THEME CUSTOMIZATION
+## THEME CUSTOMIZATION
 
 Edit `src/app/globals.css` to customize colors:
 
@@ -228,7 +233,7 @@ Edit `src/app/globals.css` to customize colors:
 
 ---
 
-## 🚀 NEXT STEPS (Phase 2)
+## NEXT STEPS (Phase 2)
 
 ### Week 1-2: Database & Auth
 1. Set up PostgreSQL or Supabase
@@ -262,7 +267,7 @@ Edit `src/app/globals.css` to customize colors:
 
 ---
 
-## 📞 SUPPORT
+## SUPPORT
 
 - Check `docs/` folder for detailed documentation
 - Review `docs/status/MVP_STATUS.md` for current status
@@ -270,13 +275,13 @@ Edit `src/app/globals.css` to customize colors:
 
 ---
 
-## ✅ SUCCESS!
+## SUCCESS!
 
 Your Interactive Coding Interview Platform MVP is ready to test! 🎉
 
 **Run this now:**
 ```bash
-cd /home/j/Desktop/goblin-coder-platform
+cd /home/phantom/Documents/code/experiments/Goblin-Coder-Platform
 npm run dev
 ```
 

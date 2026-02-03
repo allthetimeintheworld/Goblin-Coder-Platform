@@ -63,6 +63,10 @@ Goblin-Coder-Platform/
 4. Run database migrations: `npx prisma migrate dev`
 5. Start development server: `npm run dev`
 
+## Documentation
+
+Start with `docs/INDEX.md` for a guided map of the docs, including quickstart, architecture, and status updates.
+
 ## Architecture
 
 This platform follows a modern full-stack architecture with:

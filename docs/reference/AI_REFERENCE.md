@@ -1,5 +1,8 @@
 # AI Development Reference
 
+Docs Index: `docs/INDEX.md`
+
+
 This document serves as a reference for AI-assisted development of the  Tech Interview Platform.
 
 ## Development Guidelines

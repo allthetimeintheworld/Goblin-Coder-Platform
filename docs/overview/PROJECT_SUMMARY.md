@@ -1,6 +1,9 @@
 # Project Summary
 
-## 🎯 What We've Built
+Docs Index: `docs/INDEX.md`
+
+
+## What We've Built
 
 A complete foundation for an **Interactive Coding Interview Platform**. This is a production-ready structure with:
 
@@ -14,14 +17,14 @@ A complete foundation for an **Interactive Coding Interview Platform**. This is 
 - ✅ Utility functions and helpers
 - ✅ Comprehensive documentation
 
-## 📁 What's Included
+## What's Included
 
 ### Documentation (`/docs`)
 1. **docs/architecture/ARCHITECTURE.md** - System design, data flow, security considerations
 2. **docs/reference/AI_REFERENCE.md** - Development patterns, code style, best practices
 3. **docs/status/ROADMAP.md** - 10-week development plan with milestones
 4. **docs/guides/DEVELOPMENT_PROMPT.md** - Enhanced prompt for AI-assisted development
-5. **QUICK_START.md** - Setup instructions and next steps
+5. **docs/guides/QUICKSTART.md** - Setup instructions and next steps
 
 ### Database Schema (`/prisma`)
 Complete PostgreSQL schema with:
@@ -58,7 +61,7 @@ Helper functions for:
 - Runtime/memory formatting
 - Slug generation
 
-## 🚀 Next Steps
+## Next Steps
 
 ### Immediate Actions:
 1. **Install dependencies**: `npm install`
@@ -72,7 +75,7 @@ Helper functions for:
 4. **Week 7-9**: Leaderboard, behavioral questions, Big O tutorials
 5. **Week 10**: Polish, testing, deployment
 
-## 💡 Key Features to Implement
+## Key Features to Implement
 
 ### Core MVP Features:
 - [ ] User authentication (email + OAuth)
@@ -90,7 +93,7 @@ Helper functions for:
 - [ ] Interactive quizzes
 - [ ] Learning tips throughout journey
 
-## 🏗️ Architecture Highlights
+## Architecture Highlights
 
 ### Modern Stack:
 - **Frontend**: Next.js 14, React 18, TypeScript, Tailwind CSS
@@ -128,7 +131,7 @@ This platform teaches:
 ## How to Use This Structure
 
 ### For Development:
-1. Read `docs/QUICK_START.md` for setup
+1. Read `docs/guides/QUICKSTART.md` for setup
 2. Follow `docs/status/ROADMAP.md` for feature order
 3. Reference `docs/architecture/ARCHITECTURE.md` for design decisions
 4. Use `docs/reference/AI_REFERENCE.md` as coding guide
@@ -146,7 +149,7 @@ This platform teaches:
 - Documentation explains "why" not just "what"
 - Extensible architecture for future features
 
-##  Key Insights
+## Key Insights
 
 ### Why This Structure Works:
 1. **Comprehensive**: Everything needed to start building
@@ -162,7 +165,7 @@ This platform teaches:
 - Gamification through leaderboard
 - Behavioral + technical prep in one place
 
-## 📦 Files Created
+## Files Created
 
 ```
 goblin-coder-interview-platform/
@@ -178,7 +181,7 @@ goblin-coder-interview-platform/
 │   ├── docs/reference/AI_REFERENCE.md (Development guidelines)
 │   ├── docs/status/ROADMAP.md (10-week plan)
 │   ├── docs/guides/DEVELOPMENT_PROMPT.md (AI instructions)
-│   ├── QUICK_START.md (Setup guide)
+│   ├── docs/guides/QUICKSTART.md (Setup guide)
 │   └── docs/overview/PROJECT_SUMMARY.md (This file)
 ├── prisma/
 │   └── schema.prisma (Complete database schema)
@@ -195,7 +198,7 @@ goblin-coder-interview-platform/
         └── big-o.ts (Big O concepts)
 ```
 
-## 🎉 You're Ready!
+## You're Ready!
 
 You now have a complete, production-ready structure for building an interactive coding interview platform. The foundation is solid, the architecture is sound, and the path forward is clear.
 

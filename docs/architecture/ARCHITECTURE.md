@@ -1,5 +1,8 @@
 # Architecture Documentation
 
+Docs Index: `docs/INDEX.md`
+
+
 ## System Overview
 
 The Goblin Coder Interactive Platform is a full-stack web application designed to provide an engaging, gamified learning experience for coding interview preparation.

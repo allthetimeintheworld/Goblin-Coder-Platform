@@ -5,6 +5,9 @@
 ║                                                                              ║
 ╚══════════════════════════════════════════════════════════════════════════════╝
 
+Docs Index: `docs/INDEX.md`
+
+
 ✅ COMPLETED: Full project structure with production-ready architecture
 
 📦 WHAT'S BEEN CREATED:
@@ -14,7 +17,7 @@
    • docs/reference/AI_REFERENCE.md - Development patterns and guidelines
    • docs/status/ROADMAP.md - 10-week development timeline
    • docs/guides/DEVELOPMENT_PROMPT.md - Enhanced AI prompt for development
-   • QUICK_START.md - Setup and getting started guide
+   • docs/guides/QUICKSTART.md - Setup and getting started guide
    • docs/overview/PROJECT_SUMMARY.md - Comprehensive overview
 
 2. DATABASE SCHEMA (prisma/schema.prisma)
@@ -75,7 +78,7 @@
 
 📚 KEY DOCUMENTS TO READ:
 
-1. START HERE: docs/QUICK_START.md
+1. START HERE: docs/guides/QUICKSTART.md
 2. ARCHITECTURE: docs/architecture/ARCHITECTURE.md
 3. DEVELOPMENT: docs/reference/AI_REFERENCE.md
 4. TIMELINE: docs/status/ROADMAP.md
@@ -89,7 +92,7 @@ Auth: NextAuth.js
 Code Execution: Judge0 API
 Deployment: Vercel
 
-�� UNIQUE VALUE:
+UNIQUE VALUE:
 
 • Transform static book into interactive platform
 • Immediate feedback on coding solutions
