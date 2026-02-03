@@ -5,7 +5,6 @@ services:
   # PostgreSQL Database
   db:
     image: postgres:16-alpine
-    container_name: goblin-postgres
     restart: unless-stopped
     environment:
       POSTGRES_USER: ${POSTGRES_USER:-goblin_user}
@@ -28,7 +27,6 @@ services:
       context: .
       dockerfile: Dockerfile
       target: development
-    container_name: goblin-app
     restart: unless-stopped
     ports:
       - "3000:3000"
@@ -57,13 +55,13 @@ services:
       sh -c "
         npx prisma migrate deploy &&
         npx prisma db seed || true &&
-        npm run dev
+        # Bind to 0.0.0.0 so Docker can publish port 3000 to the host.
+        npm run dev -- -H 0.0.0.0 -p 3000
       "
 
   # Database Admin (pgAdmin) - Optional
   pgadmin:
     image: dpage/pgadmin4:latest
-    container_name: goblin-pgadmin
     restart: unless-stopped
     environment:
       PGADMIN_DEFAULT_EMAIL: ${PGADMIN_EMAIL:-admin@goblin.local}
@@ -84,7 +82,6 @@ services:
       context: .
       dockerfile: Dockerfile
       target: development
-    container_name: goblin-test
     environment:
       - NODE_ENV=test
       - DATABASE_URL=postgresql://${POSTGRES_USER:-goblin_user}:${POSTGRES_PASSWORD:-goblin_password}@db:5432/${POSTGRES_DB:-goblin_db}_test?schema=public

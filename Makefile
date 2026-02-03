@@ -1,7 +1,10 @@
 # Makefile for Goblin Interview Platform
 # Provides convenient shortcuts for common Docker operations
 
-.PHONY: help build up down logs shell test db-shell db-migrate db-seed db-reset clean prod
+# Keep a stable Compose project name so existing containers are reused
+export COMPOSE_PROJECT_NAME ?= goblin-coder-platform
+
+.PHONY: help build up down logs shell test db-shell db-migrate db-seed db-reset clean prod dockerclean
 
 # Default target
 help:
@@ -150,6 +153,10 @@ clean:
 	@read -p "Are you sure? [y/N] " confirm && [ "$$confirm" = "y" ]
 	docker-compose down -v --remove-orphans
 	docker rmi goblin-platform:prod 2>/dev/null || true
+
+# Remove all containers and volumes for this project
+dockerclean:
+	docker-compose down -v --remove-orphans
 
 # Remove everything including images
 clean-all: clean
