@@ -3,7 +3,7 @@
 ## ⚡ FASTEST START (Single Command)
 
 ```bash
-cd /home/j/Desktop/goblin-coder-platform && ./start.sh
+cd /home/j/Desktop/goblin-coder-platform && ./scripts/start.sh
 ```
 
 **OR manually:**
@@ -44,7 +44,7 @@ goblin-coder-platform/
 ├── 📂 prisma/
 │   └── schema.prisma           # Database schema
 ├── package.json                # Dependencies
-├── start.sh                    # Quick start script
+├── scripts/start.sh            # Quick start script
 └── docs/status/MVP_STATUS.md               # This file
 ```
 

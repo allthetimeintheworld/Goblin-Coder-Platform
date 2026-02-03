@@ -66,7 +66,7 @@
 │  Option 1 (Fastest):                                                         │
 │  ──────────────────                                                          │
 │  $ cd /home/j/Desktop/goblin-coder-platform                           │
-│  $ ./start.sh                                                                │
+│  $ ./scripts/start.sh                                                        │
 │                                                                              │
 │  Option 2 (Manual):                                                          │
 │  ──────────────────                                                          │
@@ -183,4 +183,3 @@
 ║                        Happy Coding! 💻🚀                                     ║
 ║                                                                               ║
 ╚═══════════════════════════════════════════════════════════════════════════════╝
-
