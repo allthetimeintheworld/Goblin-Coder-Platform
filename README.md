@@ -35,14 +35,14 @@ An interactive web platform for coding interview preparation based on common Tec
 - **Judge0 API** for code execution
 
 ### Infrastructure
-- **cloudflre** for deployment
+- **Cloudflare** for deployment
 - **Supabase** for database hosting
 - **Docker** for local development
 
 ## Project Structure
 
 ```
-goblin-coder-interview-platform/
+Goblin-Coder-Platform/
 ├── src/
 │   ├── app/                    # Next.js App Router
 │   ├── components/             # Reusable UI components
@@ -51,6 +51,7 @@ goblin-coder-interview-platform/
 │   └── data/                  # Static data (problems, tips)
 ├── prisma/                    # Database schema and migrations
 ├── public/                    # Static assets
+├── docker/                    # Dockerfiles, compose, and DB init scripts
 ├── docs/                      # Architecture and design docs
 └── config files
 ```
@@ -62,6 +63,10 @@ goblin-coder-interview-platform/
 3. Set up environment variables
 4. Run database migrations: `npx prisma migrate dev`
 5. Start development server: `npm run dev`
+
+## Documentation
+
+Start with `docs/INDEX.md` for a guided map of the docs, including quickstart, architecture, and status updates.
 
 ## Architecture
 

@@ -1,0 +1,25 @@
+# Docker Compose Production Override
+# Usage: docker-compose -f docker/docker-compose.yml -f docker/docker-compose.prod.yml up -d
+
+services:
+  app:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+      target: production
+    container_name: goblin-app-prod
+    restart: always
+    environment:
+      - NODE_ENV=production
+    volumes: []  # No volume mounts in production
+    command: ["node", "server.js"]
+
+  db:
+    restart: always
+    # In production, use managed database service instead
+    # Comment out this service and set DATABASE_URL to your managed DB
+
+  # Disable pgadmin in production
+  pgadmin:
+    profiles:
+      - never
